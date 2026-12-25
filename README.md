@@ -44,6 +44,5 @@ python train.py
 
 Run the notebook from top to bottom for the complete analysis and figures. The script independently reproduces the model comparison, validation curves, importance table and Kaggle submission. To open the notebook locally, run `python -m jupyterlab` from this folder.
 
-## Credits
-
-The starting point was Guillaume Dreyer’s MATH 446 Spring 2026 Titanic lecture on feature engineering and classification. This project extends the exercise with ticket-level validation, a comparison with XGBoost, probability calibration plots and permutation importance. Data come from [Kaggle’s Titanic competition](https://www.kaggle.com/competitions/titanic/data). The original lecture notebook is excluded.
+## Data Info
+ Data come from [Kaggle’s Titanic competition](https://www.kaggle.com/competitions/titanic/data). 

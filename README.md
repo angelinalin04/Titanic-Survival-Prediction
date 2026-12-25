@@ -18,6 +18,8 @@ A balanced random forest with 200 trees and maximum depth 5 led the comparison b
 
 ## Run locally
 
+The notebook reads the original passenger records from the [data folder](data/README.md). It extracts titles from passenger names and deck letters from cabin numbers. If the two CSV files are missing, follow the linked instructions before running the notebook.
+
 Use Python 3.12 and run the following commands from the project folder.
 
 ```bash
@@ -25,8 +27,8 @@ python -m pip install -r requirements.txt
 python -m jupyterlab
 ```
 
-Open the notebook and select Run All. It contains the processed passenger records and writes predictions to submission.csv.
+Open the notebook and select Run All. It writes 418 predictions to `submission.csv`.
 
 ## Credits
 
-Data from the [Kaggle Titanic competition](https://www.kaggle.com/competitions/titanic/data). 
+Data from the [Kaggle Titanic competition](https://www.kaggle.com/competitions/titanic/data). Feature preparation and classification methods adapted with permission from Guillaume Dreyer’s MATH 446 Lecture 8, Spring 2026.

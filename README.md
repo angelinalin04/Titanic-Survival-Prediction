@@ -171,21 +171,6 @@ The final submission achieved a Kaggle leaderboard score of **0.75358**.
 | Imbalanced-learn | SMOTE oversampling |
 | Jupyter Notebook | Interactive analysis and documentation |
 
-## Project Structure
-
-```text
-Titanic-Survival-Prediction/
-├── data/
-│   ├── titanic_train.csv
-│   └── titanic_test.csv
-├── Titanic_Survival_Prediction.ipynb
-├── README.md
-└── requirements.txt
-```
-
-## Acknowledgments
-
-- Dataset provided by the [Kaggle Titanic Competition](https://www.kaggle.com/competitions/titanic).
 
 ## Author
 

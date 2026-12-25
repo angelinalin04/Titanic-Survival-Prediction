@@ -29,4 +29,4 @@ Open the notebook and select Run All. It contains the processed passenger record
 
 ## Credits
 
-Data from the [Kaggle Titanic competition](https://www.kaggle.com/competitions/titanic/data). Feature preparation and classification methods adapted with permission from Guillaume Dreyer’s MATH 446 Lecture 8, Spring 2026.
+Data from the [Kaggle Titanic competition](https://www.kaggle.com/competitions/titanic/data). 

@@ -7,4 +7,4 @@ Download the [Kaggle competition files](https://www.kaggle.com/competitions/tita
 | train.csv | titanic_train.csv |
 | test.csv | titanic_test.csv |
 
-Keep the original columns, including Name and Cabin. Start the notebook from the parent directory.
+
